@@ -93,7 +93,7 @@ body { font-family: 'Inter', sans-serif; background: var(--light); color: var(--
 
 .btn-buy:hover { background: var(--primary); color: white; }
 
-/* --- Footer --- */
+/* --- Footer , CSS simple--- */
 .footer-custom {
     background-color: #2d3436; /* Color oscuro profesional */
     color: #dfe6e9;
